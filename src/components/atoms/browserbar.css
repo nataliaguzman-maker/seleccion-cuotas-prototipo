@@ -1,0 +1,9 @@
+.bb { width: 375px; font-family: var(--merlin-font-family-main); box-sizing: border-box; }
+.bb--ios.bb--light { background: #f8f8f8; color: #000; } .bb--ios.bb--dark { background: #3a3a3c; color: #fff; }
+.bb--android.bb--light { background: #fff; color: #1e1e1e; } .bb--android.bb--dark { background: #1e1e1e; color: #fff; }
+.bb__status { display: flex; justify-content: space-between; padding: 13px 20px 4px; font: 600 12px/17px var(--merlin-font-family-main); }
+.bb__bar { display: flex; align-items: center; gap: 12px; padding: 7px 10px 8px; }
+.bb__url { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; height: 36px; border-radius: 999px; font: 400 15px var(--merlin-font-family-main); }
+.bb--ios.bb--light .bb__url { background: #e5e5e5; } .bb--ios.bb--dark .bb__url { background: #4a4a4c; }
+.bb--android .bb__url { justify-content: flex-start; padding: 0 16px; } .bb--android.bb--light .bb__url { background: #f1f2f6; } .bb--android.bb--dark .bb__url { background: #3a3a3c; }
+.bb__share { margin-left: auto; opacity: .6; } .bb__ico { font-size: 20px; } .bb__tabs { border: 1.5px solid currentColor; border-radius: 4px; padding: 0 5px; font-size: 12px; }
